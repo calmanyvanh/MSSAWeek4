@@ -1,0 +1,6 @@
+﻿Build started at 1:27 AM...
+1>------ Build started: Project: Assignment4.1, Configuration: Debug Any CPU ------
+1>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>  Assignment4.1 -> C:\Users\calma\source\repos\Assignment4.1\bin\Debug\net10.0\Assignment4.1.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 1:28 AM and took 00.355 seconds ==========
